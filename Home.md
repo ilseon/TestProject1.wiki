@@ -29,3 +29,12 @@
     * --name : 컨테이너 이름 설정
     * -v : 데이터 볼륨 설정, 호스트와 공유할 디렉터리 설정, 파일을 컨테이너에 저장하지 않고 호스트에 바로 저장
 <pre><code>docker run -d -p 38082:8080 --name jms_web -v /home/jms/user/ilseon/logs:/usr/local/tomcat/logs jms_web</code></pre>
+!!!!!!!!!!이미지 4!!!!!!!!
+
+## 실행 컨테이너 확인
+* docker ps -a
+!!!!!!!!!!이미지 5!!!!!!!!
+
+## 컨테이너 접속
+* docker exec -it <이미지 이름, ID> /bin/bash
+!!!!!!!!!!이미지 6!!!!!!!!

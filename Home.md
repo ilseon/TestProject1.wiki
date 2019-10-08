@@ -11,7 +11,7 @@
 ## Docker 빌드
 * Docker 이미지를 만들 war 파일과 Dockerfile 파일을 같은 경로에 둠
 !!!!!!!!!!이미지 0!!!!!!!!
-* docker build [OPTIONS] PATH | URL | -
+* docker build <옵션> <Dockerfile 경로>
   * 옵션
     * -t : 생성할 이미지 이름 지정
 <pre><code>docker build -t jms_web .</code></pre>

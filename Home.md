@@ -11,4 +11,4 @@
 * docker build [OPTIONS] PATH | URL | -
   * OPTIONS
     * -t : 생성할 이미지 이름 지정
-	docker build -t jms_web
+    docker build -t jms_web

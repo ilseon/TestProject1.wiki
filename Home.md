@@ -12,7 +12,7 @@
 * Docker 이미지를 만들 war 파일과 Dockerfile 파일을 같은 경로에 둠
 !!!!!!!!!!이미지 0!!!!!!!!
 * docker build [OPTIONS] PATH | URL | -
-  * OPTIONS
+  * 옵션
     * -t : 생성할 이미지 이름 지정
 <pre><code>docker build -t jms_web .</code></pre>
 !!!!!!!!!!이미지 2!!!!!!!!
@@ -20,3 +20,12 @@
 ## Docker 이미지 확인
 * docker images
 !!!!!!!!!!이미지 3!!!!!!!!
+
+## Docker 컨테이너 실행
+* docker run <옵션> <이미지 이름, ID> <명령> <매개변수>
+  * 옵션
+    * -d : Detached 모드, 데몬 모드, 컨테이너 백그라운드로 시랳ㅇ
+    * -p : 호스트에 연결된 컨테이너의 특정 포트를 외부로 노출
+    * --name : 컨테이너 이름 설정
+    * -v : 데이터 볼륨 설정, 호스트와 공유할 디렉터리 설정, 파일을 컨테이너에 저장하지 않고 호스트에 바로 저장
+<pre><code>docker run -d -p 38082:8080 --name jms_web -v /home/jms/user/ilseon/logs:/usr/local/tomcat/logs jms_web</code></pre>
